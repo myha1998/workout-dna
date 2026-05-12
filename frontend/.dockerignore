@@ -1,0 +1,27 @@
+# Dependencies
+node_modules
+bun.lockb
+
+# Build outputs
+dist
+.cache
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Development
+.vscode
+.idea
+coverage
+
+# Git
+.git
+.gitignore
+
+# Misc
+*.md
+README*
+LICENSE
+TASKS.md
